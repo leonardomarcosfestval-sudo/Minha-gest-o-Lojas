@@ -1,0 +1,1 @@
+# Minha-gest-o-Lojas
